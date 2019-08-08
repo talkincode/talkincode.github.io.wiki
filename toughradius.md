@@ -1,1 +1,1 @@
-- [ToughRADIUS 对接 freeRADIUS 实现 EAP 认证](toughradius_freeradius_eap)
+- [ToughRADIUS 对接 freeRADIUS 实现 EAP 认证](https://www.bilibili.com/video/av61467392/)
