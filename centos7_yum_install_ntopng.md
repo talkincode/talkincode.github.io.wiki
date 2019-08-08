@@ -1,3 +1,5 @@
+# centos7下yum 安装 ntopng
+
 先安装 epel
 
 > yum install epel-release
